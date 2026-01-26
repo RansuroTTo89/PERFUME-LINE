@@ -1,0 +1,13 @@
+
+
+@font-face {
+    font-family: "Quicksand";
+    src: url(../fonts/Quicksand/Quicksand-Medium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Quicksand";
+    src: url(../fonts/Quicksand/Quicksand-Bold.ttf);
+    font-weight: 700;
+}
